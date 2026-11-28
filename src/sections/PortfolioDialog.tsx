@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { PORTFOLIO_URL, REELS } from '../data/content';
+import { INSTAGRAM_URL, PORTFOLIO_URL, REELS } from '../data/content';
 import { anchorClick, useSite } from '../SiteContext';
 import { Overlay } from '../components/ui/Overlay';
 import { PillLink } from '../components/ui/PillCta';
@@ -149,14 +149,19 @@ export function PortfolioDialog() {
           </div>
         </article>
 
-        <a
-          href={PORTFOLIO_URL}
-          target="_blank"
-          rel="noopener"
-          className="flex items-center gap-2.5 self-start rounded-full border border-cream/30 px-[18px] py-3 text-[15px] font-extrabold text-cream no-underline transition-[border-color] duration-200 hover:border-pink hover:text-cream"
-        >
-          Ver más en Instagram <span className="text-pink">↗</span>
-        </a>
+        <div className="flex flex-wrap gap-2.5">
+          <PillLink size="md" href={PORTFOLIO_URL} target="_blank" rel="noopener">
+            Ver portafolio completo
+          </PillLink>
+          <a
+            href={INSTAGRAM_URL}
+            target="_blank"
+            rel="noopener"
+            className="flex min-h-[52px] items-center gap-2.5 rounded-full border border-cream/30 px-[18px] text-[15px] font-extrabold text-cream no-underline transition-[border-color] duration-200 hover:border-pink hover:text-cream"
+          >
+            Ver más en Instagram <span className="text-pink">↗</span>
+          </a>
+        </div>
       </div>
     </Overlay>
   );
