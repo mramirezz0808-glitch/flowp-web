@@ -1,0 +1,76 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #0b0a0d;
+  --color-ink-2: #17141b;
+  --color-cream: #fff6ec;
+  --color-pink: #ff2e88;
+  --color-raspberry: #c2185b;
+  --color-plum: #3a1446;
+  --color-blush: #ffe3ef;
+  --color-lime: #c8f031;
+  --color-sand: #eee8df;
+  --color-stone: #5c554d;
+
+  --font-display: 'Unbounded', sans-serif;
+  --font-sans: 'Manrope', sans-serif;
+
+  --ease-out-quint: cubic-bezier(0.23, 1, 0.32, 1);
+
+  --animate-arc-a: arcA 16s ease-in-out infinite;
+  --animate-arc-b: arcB 19s ease-in-out infinite;
+  --animate-marquee: marquee 32s linear infinite;
+  --animate-spin-slow: spin 14s linear infinite;
+  --animate-drop: drop 1.8s cubic-bezier(0.23, 1, 0.32, 1) infinite;
+  --animate-pulse-ring: pulseRing 2s cubic-bezier(0.23, 1, 0.32, 1) infinite;
+
+  @keyframes arcA {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(-2%, 1.5%) scale(1.03); }
+  }
+  @keyframes arcB {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(2.5%, -1%) scale(0.98); }
+  }
+  @keyframes marquee {
+    to { transform: translateX(-50%); }
+  }
+  @keyframes drop {
+    0% { transform: translateY(-140%); }
+    35%, 65% { transform: translateY(0); }
+    100% { transform: translateY(140%); }
+  }
+  @keyframes pulseRing {
+    0% { transform: scale(1); opacity: 0.6; }
+    100% { transform: scale(1.9); opacity: 0; }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 72px;
+  }
+  body {
+    margin: 0;
+    background: var(--color-ink);
+    color: var(--color-cream);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  :focus-visible {
+    outline: 2px solid var(--color-lime);
+    outline-offset: 3px;
+  }
+  ::selection {
+    background: var(--color-pink);
+    color: var(--color-ink);
+  }
+  button { cursor: pointer; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; }
+}
