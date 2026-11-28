@@ -1,4 +1,4 @@
-import { INSTAGRAM_HANDLE, INSTAGRAM_URL, NAV_MAIN, WHATSAPP_URL } from '../data/content';
+import { EMAIL, INSTAGRAM_HANDLE, INSTAGRAM_URL, NAV_MAIN, WHATSAPP_URL } from '../data/content';
 import { anchorClick, useSite } from '../SiteContext';
 import { InstagramIcon, WhatsAppIcon } from '../components/ui/Icons';
 import { LogoText } from '../components/ui/Logo';
@@ -35,8 +35,13 @@ export function Footer() {
             <InstagramIcon size={18} />
             {INSTAGRAM_HANDLE}
           </a>
-          {/* TODO: replace with the agency's email address */}
-          <span className="py-2">[Correo]</span>
+          <a href={`mailto:${EMAIL}`} className={`flex items-center gap-2.5 ${link}`}>
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" className="flex-none" fill="none" stroke="currentColor" strokeWidth="2">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m3 7 9 6 9-6" />
+            </svg>
+            {EMAIL}
+          </a>
         </div>
         <div className="flex flex-col gap-1">
           <a href="#" className={link}>

@@ -12,4 +12,4 @@ npm run build    # outputs to dist/
 - Copy, services, packages, FAQs and reels: `src/data/content.ts`.
 - Sections: `src/sections/`. Shared UI (logo, pill CTAs, overlay, icons): `src/components/ui/`.
 - "Ver portafolio" links go to the Claude Design portfolio (`PORTFOLIO_URL` in `content.ts`; override with `VITE_PORTFOLIO_URL`).
-- Placeholders to fill in: the reel "Objetivo/Solución" text in `content.ts` and the footer email in `Footer.tsx`.
+- Placeholders to fill in: the reel "Objetivo/Solución" text in `content.ts`.
