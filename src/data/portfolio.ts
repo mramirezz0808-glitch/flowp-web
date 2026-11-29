@@ -41,8 +41,7 @@ export const CASE_STUDIES: CaseStudy[] = [
   {
     eyebrow: 'Resultados',
     name: 'GP Car Store',
-    description:
-      'GP Car Store vende accesorios para autos con envíos a todo el Perú. Nos encargamos de su cuenta de Instagram desde cero con videos virales y vendedores: contenido pensado para alcanzar a más personas y convertirlas en clientes.',
+    description: 'Accesorios para autos con envíos a todo el Perú. Hicimos crecer su Instagram desde cero con videos virales y vendedores.',
     tags: [
       { icon: 'ai', label: 'Videos creados con IA' },
       { icon: 'viral', label: 'Videos virales' },

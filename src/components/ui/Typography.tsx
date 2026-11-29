@@ -5,7 +5,7 @@ export function Eyebrow({ className, children }: { className?: string; children:
   return <div className={cx('text-xs font-extrabold uppercase tracking-[0.3em]', className)}>{children}</div>;
 }
 
-/** Small uppercase label used above content blocks ("El problema", "Entregables"…). */
+/** Small uppercase label used above content blocks ("Lo que logras", "Entregables"…). */
 export function Label({ className, children }: { className?: string; children: ReactNode }) {
   return <span className={cx('text-xs font-extrabold uppercase tracking-[0.22em] text-cream/60', className)}>{children}</span>;
 }

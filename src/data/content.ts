@@ -39,8 +39,6 @@ export interface Service {
   need: Need;
   valor: string;
   cta: string;
-  problema: string;
-  beneficios: string[];
   items: string[];
 }
 
@@ -48,22 +46,16 @@ export const SERVICES: Service[] = [
   {
     n: '01', name: 'Branding', short: 'branding', need: 'Branding', cta: 'Cotizar mi marca',
     valor: 'Una marca reconocible y coherente, con un mensaje claro que facilita que te elijan.',
-    problema: 'Tu marca se ve distinta en cada red, nadie la recuerda y terminas compitiendo solo por precio.',
-    beneficios: ['Te reconocen al primer vistazo', 'Cobras con más seguridad', 'Todos comunican igual'],
     items: ['Marca personal', 'Identidad verbal y visual', 'Estrategia y posicionamiento', 'Branding y rebranding', 'Manual de marca', 'Dirección de arte'],
   },
   {
     n: '02', name: 'Marketing', short: 'marketing', need: 'Marketing', cta: 'Cotizar mi plan',
     valor: 'Un plan con objetivos medibles que convierte la atención en oportunidades de venta.',
-    problema: 'Publicas seguido, pero los likes no se convierten en mensajes ni en ventas.',
-    beneficios: ['Objetivos y números claros', 'Más consultas por WhatsApp', 'Presupuesto de ads bien usado'],
     items: ['Estrategia de contenidos', 'Gestión de redes sociales', 'Meta Ads y TikTok Ads', 'E-commerce orgánico y pagado', 'Creatividades para conversión', 'Estrategia comercial', 'Páginas web'],
   },
   {
     n: '03', name: 'Audiovisual', short: 'producción', need: 'Audiovisual', cta: 'Cotizar mi producción',
     valor: 'Contenido pensado para atrapar en los primeros segundos y llevar a la acción.',
-    problema: 'Tus videos no detienen el scroll y la gente se va antes del tercer segundo.',
-    beneficios: ['Ganchos desde el segundo uno', 'Formatos para cada red', 'Calidad profesional'],
     items: ['Videos corporativos', 'Reels, TikToks y stories', 'Edición audiovisual', 'Fotografía de producto', 'Contenido UGC', 'Dirección creativa'],
   },
 ];
@@ -140,15 +132,14 @@ export interface Pack {
   name: string;
   para: string;
   top?: boolean;
-  problema: string;
   obtienes: string;
   items: string[];
 }
 
 export const PACKS: Pack[] = [
-  { name: 'Arranque', para: 'Marcas nuevas', problema: 'Estás empezando y necesitas verte profesional desde el primer post.', obtienes: 'Una marca lista para salir a redes.', items: ['Logo e identidad básica', 'Manual de marca corto', '8 publicaciones al mes', 'Gestión de 1 red social', 'Reporte mensual'] },
-  { name: 'Flow', para: 'Para crecer', top: true, problema: 'Ya vendes, pero tus redes no traen clientes de forma constante.', obtienes: 'Contenido constante y campañas que traen consultas.', items: ['Gestión de redes sociales', '12 publicaciones al mes', '4 reels al mes', 'Campañas en Meta Ads', 'Reporte mensual con resultados'] },
-  { name: 'Full Flowp', para: 'Equipo completo', problema: 'Quieres un equipo creativo completo sin armarlo dentro de tu empresa.', obtienes: 'Marca, contenido, video y web bajo una sola estrategia.', items: ['Todo lo del paquete Flow', 'Estrategia de marca y contenidos', 'Video corporativo', 'Página web', 'Reuniones quincenales'] },
+  { name: 'Arranque', para: 'Marcas nuevas', obtienes: 'Una marca lista para salir a redes.', items: ['Logo e identidad básica', 'Manual de marca corto', '8 publicaciones al mes', 'Gestión de 1 red social', 'Reporte mensual'] },
+  { name: 'Flow', para: 'Para crecer', top: true, obtienes: 'Contenido constante y campañas que traen consultas.', items: ['Gestión de redes sociales', '12 publicaciones al mes', '4 reels al mes', 'Campañas en Meta Ads', 'Reporte mensual con resultados'] },
+  { name: 'Full Flowp', para: 'Equipo completo', obtienes: 'Marca, contenido, video y web bajo una sola estrategia.', items: ['Todo lo del paquete Flow', 'Estrategia de marca y contenidos', 'Video corporativo', 'Página web', 'Reuniones quincenales'] },
 ];
 
 export const FAQS: [string, string][] = [

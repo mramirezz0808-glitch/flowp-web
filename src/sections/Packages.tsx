@@ -29,7 +29,6 @@ export function Packages() {
                   {top && <span className="rounded-full bg-ink px-3 py-[7px] text-xs font-extrabold text-cream">El más elegido</span>}
                 </div>
                 <h3 className="m-0 font-display text-[clamp(30px,3vw,44px)] font-black uppercase leading-none tracking-[-0.05em]">{p.name}</h3>
-                <p className="-mt-1.5 mb-0 text-[15px] font-bold leading-normal text-pretty opacity-85">{p.problema}</p>
                 <ul className="m-0 flex flex-1 list-none flex-col p-0">
                   {p.items.map((it) => (
                     <li key={it} className={cx('flex items-start gap-3 border-b py-[11px] text-[15px] font-bold leading-[1.4]', top ? 'border-ink/16' : 'border-cream/10')}>

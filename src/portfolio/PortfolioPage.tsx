@@ -289,9 +289,6 @@ export function PortfolioPage() {
               Nos adaptamos a <span className={cx('text-pink', glowText)}>tu marca</span>
             </h2>
             <div className="flex flex-col gap-6">
-              <p className="m-0 text-[17px] leading-[1.55] text-pretty text-blush/75">
-                Cada marca tiene su tono, su público y sus objetivos. Elegimos el formato y el estilo que mejor funcionan para la tuya.
-              </p>
               <div className="flex flex-wrap gap-2.5">
                 {VIDEO_FORMATS.map((f) => (
                   <span key={f} className="rounded-full border border-blush/25 px-4 py-[9px] text-sm font-semibold text-blush">
