@@ -7,17 +7,12 @@ import { cx } from '../components/ui/cx';
 const SEG = 0.75 / NOTS.length;
 
 /**
- * "Lo que no somos": each line gets struck through as you scroll, then the
- * Flowp statement fades in while a pink "melt" drips into the next section.
+ * "Lo que no somos": each line gets struck through as you scroll,
+ * then the Flowp statement fades in over the textured background.
  */
 export function About() {
   const ref = useRef<HTMLDivElement>(null);
-  const [np, mp] = useScrollProgress(
-    ref,
-    (r, vh) => [clamp01((vh * 0.85 - r.top) / (r.height * 0.55)), clamp01((vh - r.bottom + r.height * 0.15) / (vh * 0.6))],
-    [0, 0],
-    [1, 1],
-  );
+  const [np] = useScrollProgress(ref, (r, vh) => [clamp01((vh * 0.85 - r.top) / (r.height * 0.55))], [0], [1]);
   const finished = np >= 0.75;
 
   return (
@@ -33,7 +28,7 @@ export function About() {
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-ink/55" />
       <div
         ref={ref}
-        className="relative mx-auto flex max-w-[1360px] flex-col items-center gap-[clamp(8px,1.4vw,16px)] px-[clamp(20px,4vw,48px)] pt-[clamp(80px,10vw,150px)] pb-[clamp(220px,26vw,360px)] text-center"
+        className="relative mx-auto flex max-w-[1360px] flex-col items-center gap-[clamp(8px,1.4vw,16px)] px-[clamp(20px,4vw,48px)] pt-[clamp(80px,10vw,150px)] pb-[clamp(120px,14vw,200px)] text-center"
       >
         <div className="mb-[clamp(14px,2vw,28px)] text-xs font-extrabold uppercase tracking-[0.3em] text-cream/75">Lo que no somos</div>
         {NOTS.map((t, i) => {
@@ -70,31 +65,9 @@ export function About() {
         </div>
       </div>
 
-      <svg aria-hidden="true" viewBox="0 0 1440 420" preserveAspectRatio="none" className="pointer-events-none absolute inset-x-0 bottom-0 h-[clamp(240px,28vw,400px)] w-full">
-        <defs>
-          <linearGradient id="melt" x1="0" y1="0" x2="0.3" y2="1">
-            <stop offset="0" stopColor="#0B0A0D" />
-            <stop offset="0.5" stopColor="#C2185B" />
-            <stop offset="0.75" stopColor="#FF2E88" />
-            <stop offset="1" stopColor="#0B0A0D" />
-          </linearGradient>
-          <filter id="meltF" x="-20%" y="-20%" width="140%" height="140%">
-            <feTurbulence type="fractalNoise" baseFrequency="0.01 0.03" numOctaves="2" seed="7" />
-            <feDisplacementMap in="SourceGraphic" scale="30" />
-            <feGaussianBlur stdDeviation="4" />
-          </filter>
-          <filter id="meltH" x="-50%" y="-50%" width="200%" height="200%">
-            <feGaussianBlur stdDeviation="30" />
-          </filter>
-        </defs>
-        <g style={{ transform: `scaleY(${(0.35 + mp * 0.65).toFixed(3)})`, transformOrigin: '50% 0', transition: 'transform 200ms linear' }}>
-          <path d="M720 0 C 724 120, 800 190, 960 250 S 1260 340, 1460 420" fill="none" stroke="#FF2E88" strokeWidth="130" opacity="0.4" filter="url(#meltH)" />
-          <g filter="url(#meltF)">
-            <path d="M720 -10 C 724 120, 800 190, 960 250 S 1260 340, 1460 420" fill="none" stroke="url(#melt)" strokeWidth="54" strokeLinecap="round" />
-            <path d="M680 0 C 670 140, 600 220, 440 290 S 140 380, -20 420" fill="none" stroke="#0B0A0D" strokeWidth="20" strokeLinecap="round" opacity="0.85" />
-          </g>
-        </g>
-        <path d="M0 360 C 300 330, 560 400, 860 370 S 1260 330, 1440 340 L 1440 420 L 0 420 Z" fill="#0B0A0D" />
+      {/* Dark wave that blends into the next section. */}
+      <svg aria-hidden="true" viewBox="0 0 1440 80" preserveAspectRatio="none" className="pointer-events-none absolute inset-x-0 bottom-0 h-[clamp(46px,5.5vw,80px)] w-full">
+        <path d="M0 20 C 300 -10, 560 60, 860 30 S 1260 -10, 1440 0 L 1440 80 L 0 80 Z" fill="#0B0A0D" />
       </svg>
     </section>
   );
