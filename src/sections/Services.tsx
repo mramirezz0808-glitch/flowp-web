@@ -14,7 +14,7 @@ export function Services() {
     <section id="servicios" className="relative scroll-mt-[72px] overflow-hidden bg-ink">
       <Glow className="-right-1/4 -top-1/5 w-[min(1000px,120vw)] bg-[radial-gradient(circle,rgba(255,46,136,0.32),rgba(58,20,70,0.25)_35%,rgba(11,10,13,0)_65%)]" />
       <Container className="flex flex-col gap-[clamp(36px,5vw,64px)] py-[clamp(80px,10vw,140px)]">
-        <div className="grid items-end gap-x-16 gap-y-5 grid-cols-[repeat(auto-fit,minmax(min(100%,360px),1fr))]">
+        <div className="grid items-end gap-x-12 gap-y-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,400px)]">
           <SectionTitle accent="un flujo.">Tres áreas,</SectionTitle>
           <p className="m-0 max-w-[360px] text-base leading-[1.55] text-cream/72">
             Cada área resuelve un problema distinto. Toca una para ver qué logras y qué te entregamos.

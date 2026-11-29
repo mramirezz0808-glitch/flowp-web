@@ -28,7 +28,7 @@ export function SectionTitle({ children, accent, className }: { children: ReactN
 /** Two-column header: title on the left, short intro on the right (stacks on mobile). */
 export function SectionHeader({ title, intro }: { title: ReactNode; intro: ReactNode }) {
   return (
-    <div className="grid items-end gap-x-16 gap-y-5 grid-cols-[repeat(auto-fit,minmax(min(100%,360px),1fr))]">
+    <div className="grid items-end gap-x-12 gap-y-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,400px)]">
       {title}
       <p className="m-0 max-w-[400px] text-[17px] leading-[1.55] text-cream/78">{intro}</p>
     </div>
