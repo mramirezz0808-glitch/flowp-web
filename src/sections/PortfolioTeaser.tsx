@@ -31,9 +31,7 @@ export function PortfolioTeaser() {
               <br />
               hacemos
             </span>
-            <span className="text-base font-bold text-cream/85">
-              {REELS.length} proyectos · {REELS.map((r) => r.cliente).join(', ')}
-            </span>
+            <span className="text-base font-bold text-cream/85">Proyectos</span>
           </span>
           <span
             aria-hidden="true"
