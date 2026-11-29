@@ -140,7 +140,7 @@ function MobileMenu({ active }: { active: SectionId }) {
         ))}
       </div>
       <div className="mt-6 flex flex-col gap-2.5">
-        <a href={PORTFOLIO_URL} target="_blank" rel="noopener" className="rounded-full border border-cream/35 p-[17px] text-center text-lg font-extrabold text-cream no-underline">
+        <a href={PORTFOLIO_URL} className="rounded-full border border-cream/35 p-[17px] text-center text-lg font-extrabold text-cream no-underline">
           Ver portafolio ↗
         </a>
         <a href={WHATSAPP_QUOTE_URL} target="_blank" rel="noopener" className="rounded-full bg-pink p-[18px] text-center text-lg font-extrabold text-ink no-underline hover:text-ink">

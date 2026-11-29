@@ -150,7 +150,7 @@ export function PortfolioDialog() {
         </article>
 
         <div className="flex flex-wrap gap-2.5">
-          <PillLink size="md" href={PORTFOLIO_URL} target="_blank" rel="noopener">
+          <PillLink size="md" href={PORTFOLIO_URL}>
             Ver portafolio completo
           </PillLink>
           <a

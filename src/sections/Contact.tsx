@@ -86,7 +86,7 @@ function ContactCard() {
             <InstagramIcon />
             {INSTAGRAM_HANDLE}
           </a>
-          <PillLink tone="ink" href={PORTFOLIO_URL} target="_blank" rel="noopener" className="mt-2 self-start pl-5 text-[15px]" dotClassName="!size-[38px] bg-pink text-ink">
+          <PillLink tone="ink" href={PORTFOLIO_URL} className="mt-2 self-start pl-5 text-[15px]" dotClassName="!size-[38px] bg-pink text-ink">
             Ver portafolio
           </PillLink>
         </div>

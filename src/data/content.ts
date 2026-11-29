@@ -4,9 +4,9 @@ export const WHATSAPP_QUOTE_URL = `${WHATSAPP_URL}?text=${encodeURIComponent('Ho
 export const INSTAGRAM_URL = 'https://www.instagram.com/flowp_pe/';
 export const INSTAGRAM_HANDLE = '@flowp_pe';
 export const EMAIL = 'flowppe@gmail.com';
-/** Portfolio link used by "Ver portafolio" buttons (Claude Design). Override with VITE_PORTFOLIO_URL. */
+/** The portfolio page (portafolio/index.html). Override with VITE_PORTFOLIO_URL. */
 export const PORTFOLIO_URL: string =
-  import.meta.env.VITE_PORTFOLIO_URL || 'https://claude.ai/design/p/c7675f0f-6b08-4d7f-a0ad-a047f30c24e8?file=Portafolio+Flowp.dc.html';
+  import.meta.env.VITE_PORTFOLIO_URL || '/portafolio/';
 
 export const HEADER_H = 72;
 export const MOBILE_BP = 960;
